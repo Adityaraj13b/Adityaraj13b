@@ -1,0 +1,134 @@
+{
+  "username": "Adityaraj13b",
+  "name": "ADITYA",
+  "displayName": "Aditya Raj",
+  "role": "AI/ML Engineer building intelligent, real-world applications",
+  "location": "Ghaziabad, India",
+  "accent": "#E1141A",
+  "about": [
+    {
+      "message": "building AI-powered applications and improving my engineering portfolio",
+      "date": "today"
+    },
+    {
+      "message": "learning advanced DSA, machine learning and full-stack development",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Road Guardian AI and contributed to AeroPulse-X",
+      "date": "2026"
+    },
+    {
+      "message": "started my engineering journey in 2022",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "FastAPI",
+    "Streamlit",
+    "scikit-learn",
+    "YOLOv8",
+    "Pandas",
+    "NumPy",
+    "MySQL",
+    "Git",
+    "Vite",
+    "GSAP",
+    "n8n"
+  ],
+  "projects": [
+    {
+      "name": "Road Guardian AI",
+      "url": "https://github.com/Adityaraj13b/Road-Guardian-AI",
+      "description": "AI-powered road damage detection and risk assessment platform.",
+      "language": "Python",
+      "tags": [
+        "YOLOv8",
+        "FastAPI",
+        "n8n"
+      ]
+    },
+    {
+      "name": "AeroPulse-X",
+      "url": "https://github.com/neeravjain91-jpg/final-aeropulse",
+      "description": "Digital twin and predictive health monitoring for UAV piston engines.",
+      "language": "Python",
+      "tags": [
+        "Digital Twin",
+        "FastAPI",
+        "WebGL"
+      ]
+    },
+    {
+      "name": "Project Cost Estimator",
+      "url": "https://github.com/Adityaraj13b",
+      "description": "ML-based project cost estimation using public procurement data.",
+      "language": "Python",
+      "tags": [
+        "Machine Learning",
+        "Pandas",
+        "Streamlit"
+      ]
+    },
+    {
+      "name": "Personal Portfolio",
+      "url": "https://aditya-portfolio-puce-iota.vercel.app/",
+      "description": "Interactive developer portfolio built with React and motion effects.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "GSAP",
+        "Vercel"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Adityaraj13b",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/",
+      "icon": "instagram"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:YOUR_EMAIL@example.com",
+      "icon": "mail"
+    }
+  ],
+  "languageFallback": [
+    {
+      "name": "Python",
+      "percent": 45
+    },
+    {
+      "name": "TypeScript",
+      "percent": 25
+    },
+    {
+      "name": "JavaScript",
+      "percent": 15
+    },
+    {
+      "name": "C++",
+      "percent": 10
+    },
+    {
+      "name": "Other",
+      "percent": 5
+    }
+  ]
+}
